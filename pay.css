@@ -1,0 +1,59 @@
+body, html {
+    height: 100%;
+    background-image: url(images/admin\ bg.jpg)  !important;
+} 
+
+.flexview {
+    display: flex;
+}
+
+.flexview p {
+    flex: 1;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding-left: 10px;
+}
+
+.content {
+    height: 85vh;
+    background-image: url(images/admin\ bg.jpg)  !important;
+}
+
+.fruit-input {
+    margin: 0.5rem 0 0.5rem 0;
+}
+
+.remove-btn {
+    border: none;
+    background : rgb(232, 11, 11);
+    color: white;
+    background-image: url(images/admin\ bg.jpg)  !important;
+}
+
+.remove-btn:hover {
+    background: rgb(101, 194, 202);
+    color: rgb(125, 104, 241);
+}
+
+.large {
+    font-size: 1.2rem;
+    background-image: url(images/admin\ bg.jpg)  !important;
+}
+
+form {
+    height: 60vh;
+    padding-top: 70px;
+
+}
+
+.total {
+    height: 25vh;
+    justify-content: center;
+    padding-top: 10%;
+    background-image: url(images/admin\ bg.jpg)  !important;
+}
+
+.hidden {
+    display: none;
+}
+
